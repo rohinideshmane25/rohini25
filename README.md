@@ -1,4 +1,4 @@
-# Rohini Mhetre — Senior .NET Developer
+# Rohini Mhetre - Senior .NET Developer
 
 📍 Pune, India | 💼 Open to Hybrid & Remote
 
